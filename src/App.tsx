@@ -366,7 +366,6 @@ const ExtranetPage = () => (
       <li><strong>Validation.</strong> Availability cannot exceed the number of rooms and a price must be above zero. Invalid cells are highlighted, with a message, and Save is blocked.</li>
       <li><strong>Closed days are visible at a glance,</strong> with weekends tinted.</li>
       <li><strong>Arabic and RTL.</strong> The switch mirrors the layout using logical CSS (the sticky room column moves to the right) and localises dates.</li>
-      <li><strong>Keyboard and screen readers.</strong> A real table with row and column headers, labelled inputs for every cell, toggles that expose their state, and a live region for the save status.</li>
     </ul>
   </article>
 )
