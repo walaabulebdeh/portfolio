@@ -1,0 +1,48 @@
+.ex{ --ink:#0f172a; --muted:#64748b; --rule:#e2e8f0; --accent:#2563eb; --soft:#eff4ff; --bad:#dc2626; --badbg:#fee2e2; --closed:#f1f5f9; border:1px solid var(--rule); border-radius:14px; padding:18px; margin:20px 0; background:#fff; color:var(--ink); }
+.ex-head{ display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:14px; }
+.ex-head h3{ font-size:20px; margin-bottom:2px; }
+.ex-note{ font-size:13px; color:var(--muted); margin:0; }
+.ex-lang{ border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 14px; font:inherit; font-size:14px; cursor:pointer; }
+.ex-lang:hover{ background:var(--soft); }
+.ex button:focus-visible, .ex input:focus-visible, .ex select:focus-visible{ outline:3px solid var(--accent); outline-offset:1px; }
+
+.ex-scroll{ overflow-x:auto; border:1px solid var(--rule); border-radius:10px; }
+.ex-grid{ border-collapse:separate; border-spacing:0; width:max-content; min-width:100%; font-size:13px; }
+.ex-grid th, .ex-grid td{ padding:4px; border-bottom:1px solid var(--rule); border-inline-end:1px solid var(--rule); text-align:center; }
+.ex-grid thead th{ background:#f8fafc; font-weight:600; min-width:64px; }
+.ex-dow{ display:block; font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.4px; }
+.ex-date{ display:block; }
+.ex-weekend{ background:#fff7ed !important; }
+.ex-sticky{ position:sticky; inset-inline-start:0; z-index:1; background:#fff; text-align:start !important; min-width:120px; }
+thead .ex-sticky{ background:#f8fafc; }
+.ex-roomrow th{ background:var(--soft); color:#1e3a8a; font-weight:700; padding:6px 10px; border-inline-end:0; }
+.ex-rowlabel{ font-weight:500; color:var(--muted); padding-inline:10px !important; }
+.ex-grid td input{ width:58px; padding:6px 4px; text-align:center; border:1px solid transparent; border-radius:6px; background:transparent; font:inherit; color:inherit; }
+.ex-grid td input:hover{ border-color:var(--rule); }
+.ex-grid td input:focus{ background:#fff; border-color:var(--accent); }
+.ex-closed{ background:var(--closed); }
+.ex-closed input{ color:#94a3b8; text-decoration:line-through; }
+.ex-bad{ background:var(--badbg) !important; border-color:var(--bad) !important; color:var(--bad) !important; }
+.ex-toggle{ width:58px; padding:4px 0; border-radius:999px; border:1px solid var(--rule); font:inherit; font-size:12px; font-weight:600; cursor:pointer; }
+.ex-toggle.is-open{ background:#ecfdf5; color:#047857; border-color:#a7f3d0; }
+.ex-toggle.is-closed{ background:#e2e8f0; color:#475569; }
+
+.ex-savebar{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding:12px 4px; font-size:14px; color:var(--muted); }
+.ex-actions{ display:flex; gap:8px; }
+.ex-primary, .ex-ghost{ border-radius:10px; padding:9px 16px; font:inherit; font-size:14px; font-weight:600; cursor:pointer; border:1px solid var(--accent); }
+.ex-primary{ background:var(--accent); color:#fff; }
+.ex-ghost{ background:#fff; color:var(--accent); }
+.ex button:disabled{ opacity:.45; cursor:not-allowed; }
+
+.ex-bulk{ border-top:1px solid var(--rule); margin-top:6px; padding-top:16px; }
+.ex-bulk h4{ font-size:16px; margin-bottom:10px; }
+.ex-fields{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:12px; }
+.ex-bulk label{ display:flex; flex-direction:column; gap:4px; font-size:13px; color:var(--muted); font-weight:600; }
+.ex-bulk input, .ex-bulk select{ padding:8px 10px; border:1px solid var(--rule); border-radius:8px; font:inherit; font-size:14px; color:var(--ink); background:#fff; }
+.ex-days{ border:0; display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
+.ex-days legend{ font-size:13px; color:var(--muted); font-weight:600; margin-bottom:6px; padding:0; }
+.ex-chip{ border:1px solid var(--rule); background:#fff; border-radius:999px; padding:6px 12px; font:inherit; font-size:13px; cursor:pointer; }
+.ex-chip.is-on{ background:var(--soft); border-color:var(--accent); color:#1e40af; font-weight:600; }
+.ex-applyrow{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+.ex-summary{ font-size:14px; font-weight:600; color:#1e40af; }
+@media (prefers-reduced-motion:no-preference){ .ex-grid td input, .ex-toggle{ transition:background .12s, border-color .12s; } }
