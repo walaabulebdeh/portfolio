@@ -69,31 +69,38 @@ const Home = () => (
   <>
     <section className="intro">
       <p className="eyebrow">Walaa Abu Lebdeh</p>
-      <h1>Frontend engineer who builds complex, bilingual interfaces and is now designing them too.</h1>
+      <h1>Senior frontend engineer. I build complex, bilingual product interfaces for marketplaces and AI, from Figma to production.</h1>
       <p className="lede">
-        I build with React, Vue and TypeScript. I’m adding UX design practice (research, flows, Figma
-        prototypes) so that I can carry a product from the first sketch to production.
+        Most recently at Upwork, building TypeScript interfaces used by millions of people, including
+        the frontend of an AI assistant. I work in React, Next.js, Vue and Nuxt, ship Arabic and
+        English with full right-to-left support, and design in Figma.
       </p>
-    </section>
-
-    <section>
-      <h2 className="group">Designed <span>my own design work, labelled as such</span></h2>
-      <div className="grid">
-        {projects.filter((p) => p.kind === 'Designed').map((p) => <Tile key={p.slug} p={p} />)}
+      <p className="avail">Remote · Ramallah, Palestine (UTC+2) · Available now</p>
+      <div className="cta">
+        <a className="btn" href="mailto:wala.abulebdeh@gmail.com">Email me</a>
+        <a className="btn ghost" href={`${import.meta.env.BASE_URL}Walaa-Abu-Lebdeh-CV.pdf`}>Download CV</a>
+        <a className="btn ghost" href="https://www.linkedin.com/in/walaa-abu-lebdeh-851019187/">LinkedIn</a>
       </div>
     </section>
 
     <section>
-      <h2 className="group">Built <span>shipped work, implemented from design specs</span></h2>
+      <h2 className="group">Shipped <span>production work at Upwork</span></h2>
       <div className="grid">
         {projects.filter((p) => p.kind === 'Built').map((p) => <Tile key={p.slug} p={p} />)}
       </div>
     </section>
 
     <section>
-      <h2 className="group">Recreated <span>earlier work, rebuilt with made-up data</span></h2>
+      <h2 className="group">Try it <span>interactive demo of earlier work, rebuilt with made-up data</span></h2>
       <div className="grid">
         {projects.filter((p) => p.kind === 'Recreated').map((p) => <Tile key={p.slug} p={p} />)}
+      </div>
+    </section>
+
+    <section>
+      <h2 className="group">Designed &amp; built <span>my own product, design and code</span></h2>
+      <div className="grid">
+        {projects.filter((p) => p.kind === 'Designed').map((p) => <Tile key={p.slug} p={p} />)}
       </div>
     </section>
   </>
@@ -105,14 +112,14 @@ const Glide = () => (
     <h1>Guided hiring flow</h1>
     <p className="lede">
       A short, skippable sequence that asks a hirer a few easy questions and returns talent that
-      matches. I built the whole flow on the front end.
+      matches. I built the whole flow on the front end, from the first step to personalised results.
     </p>
     <Facts
       items={[
-        ['My role', 'Frontend developer. Built the entire flow'],
-        ['Design', 'Implemented from the design spec (not my design)'],
+        ['My role', 'Frontend engineer. Built the flow end to end'],
+        ['Design', 'From the product design team’s spec'],
         ['Stack', 'Vue · Nuxt · TypeScript'],
-        ['Help', 'A colleague helped with finishing work'],
+        ['Surface', 'Public, logged-out hiring entry point'],
       ]}
     />
 
@@ -180,8 +187,8 @@ const Hero = () => (
     </p>
     <Facts
       items={[
-        ['My role', 'Frontend developer'],
-        ['Design', 'Implemented from the design spec'],
+        ['My role', 'Frontend engineer. Built every part'],
+        ['Design', 'From the product design team’s spec'],
         ['Stack', 'Vue · Nuxt · TypeScript'],
         ['Surface', 'Public home page'],
       ]}
@@ -389,7 +396,9 @@ const App = () => {
           <a className="brand" href="#/">Walaa Abu Lebdeh</a>
           <nav>
             <a href="#/">Work</a>
+            <a href={`${import.meta.env.BASE_URL}Walaa-Abu-Lebdeh-CV.pdf`}>CV</a>
             <a href="https://www.linkedin.com/in/walaa-abu-lebdeh-851019187/">LinkedIn</a>
+            <a href="mailto:wala.abulebdeh@gmail.com">Email</a>
           </nav>
         </div>
       </header>
@@ -399,6 +408,9 @@ const App = () => {
       </main>
       <footer>
         <div className="wrap">
+          <p className="footcta">
+            Hiring a senior frontend engineer? <a href="mailto:wala.abulebdeh@gmail.com">wala.abulebdeh@gmail.com</a>
+          </p>
           Screenshots are from publicly available Upwork pages. Views are my own and not an official
           Upwork statement. Confidential and unreleased work is not shown.
         </div>

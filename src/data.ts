@@ -31,20 +31,12 @@ export const projects: Project[] = [
     blurb: 'A Hire / Work hero, a category grid, and a panel that reveals specialties and skills.',
   },
   {
-    slug: 'uma-talent',
-    title: 'Uma for talent — AI assistant',
-    tags: 'frontend / AI chat / memory controls',
+    slug: 'uma-ai-assistant',
+    title: 'Uma — AI assistant for talent and clients',
+    tags: 'frontend / AI chat UI / memory controls',
     kind: 'Built',
     status: 'locked',
-    blurb: 'Helped maintain a live beta AI assistant. Screenshots withheld pending approval.',
-  },
-  {
-    slug: 'uma-clients',
-    title: 'Uma for clients — AI assistant',
-    tags: 'frontend / AI chat',
-    kind: 'Built',
-    status: 'locked',
-    blurb: 'Unreleased and confidential. Happy to discuss what I can in an interview.',
+    blurb: 'Frontend work on Upwork’s AI assistant: the live beta for talent (chat and memory controls) and an unreleased version for clients. Confidential; happy to walk through it in an interview.',
   },
   {
     slug: 'hotel-extranet',
@@ -52,7 +44,7 @@ export const projects: Project[] = [
     tags: 'frontend / React / bulk editing / Arabic RTL — recreated, made-up data',
     kind: 'Recreated',
     status: 'live',
-    blurb: 'Hotels set availability and prices per room and date. Rebuilt from memory as a live demo.',
+    blurb: 'Hotels set availability and prices per room and date. Edit cells, bulk-update dates and switch to Arabic. A live demo of a tool I built for web and React Native.',
   },
   {
     slug: 'pulse-gym-app',
