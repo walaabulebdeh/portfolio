@@ -250,12 +250,18 @@ const Pulse = () => (
       Booking, points, memberships, benchmarks, workout notes, events and team tasks in one place,
       with a different view for each of three roles. I’m designing it in Figma and building it at the same time.
     </p>
+    <p>
+      I’m completing the Google UX Design Professional Certificate (Coursera, expected February
+      2027), and Pulse is where I put it into practice: user stories, flows and Figma prototypes,
+      then the build.
+    </p>
     <Facts
       items={[
         ['My role', 'Product design and build (solo)'],
         ['Platforms', 'iOS · Android · Web'],
         ['Stack', 'Expo · Supabase'],
         ['Status', 'In progress. Screens will keep evolving'],
+        ['Training', 'Google UX Design Certificate, in progress'],
       ]}
     />
     <p>
