@@ -77,6 +77,13 @@ const Home = () => (
     </section>
 
     <section>
+      <h2 className="group">Designed <span>my own design work, labelled as such</span></h2>
+      <div className="grid">
+        {projects.filter((p) => p.kind === 'Designed').map((p) => <Tile key={p.slug} p={p} />)}
+      </div>
+    </section>
+
+    <section>
       <h2 className="group">Built <span>shipped work, implemented from design specs</span></h2>
       <div className="grid">
         {projects.filter((p) => p.kind === 'Built').map((p) => <Tile key={p.slug} p={p} />)}
@@ -87,13 +94,6 @@ const Home = () => (
       <h2 className="group">Recreated <span>earlier work, rebuilt with made-up data</span></h2>
       <div className="grid">
         {projects.filter((p) => p.kind === 'Recreated').map((p) => <Tile key={p.slug} p={p} />)}
-      </div>
-    </section>
-
-    <section>
-      <h2 className="group">Designed <span>my own design work, labelled as such</span></h2>
-      <div className="grid">
-        {projects.filter((p) => p.kind === 'Designed').map((p) => <Tile key={p.slug} p={p} />)}
       </div>
     </section>
   </>
@@ -240,8 +240,8 @@ const Pulse = () => (
     <p className="eyebrow">Designed &amp; built · Work in progress</p>
     <h1>Pulse — a gym app for members, coaches and owners</h1>
     <p className="lede">
-      Booking, points, memberships and team tasks in one place, with a different view for each of
-      three roles. I’m designing it in Figma and building it at the same time.
+      Booking, points, memberships, benchmarks, workout notes, events and team tasks in one place,
+      with a different view for each of three roles. I’m designing it in Figma and building it at the same time.
     </p>
     <Facts
       items={[
@@ -251,6 +251,15 @@ const Pulse = () => (
         ['Status', 'In progress. Screens will keep evolving'],
       ]}
     />
+    <p>
+      <a
+        href="https://www.figma.com/design/wp7oieuByjIeHsEIsfBPgr/Gym-Proposal"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <strong>Open the Figma file →</strong>
+      </a>
+    </p>
 
     <h2>The problem</h2>
     <p>
@@ -274,9 +283,10 @@ const Pulse = () => (
       <li><strong>Management tasks:</strong> recurring checklists that record who ticked what and when, one-off tasks with due dates, and an owner view of overdue items.</li>
     </ul>
     <p>
-      Version 1 covers booking, points, freeze, streaks, workout logging, class history, coach
-      classes, subscriptions, checklists and tasks. Events, push notifications and installable
-      builds come next.
+      Version 1 covers booking, points, freeze, streaks, progress, benchmarks (best weight and max
+      reps per lift), private notes on the workout of the day, class history, coach classes, events,
+      subscriptions, checklists and tasks. Paying in the app through a local bank, push
+      notifications and installable builds come next.
     </p>
 
     <h2>Three roles, one product</h2>

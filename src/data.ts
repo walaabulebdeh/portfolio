@@ -61,6 +61,6 @@ export const projects: Project[] = [
     kind: 'Designed',
     status: 'progress',
     cover: 'images/pulse-cover.png',
-    blurb: 'Booking, points, memberships and team tasks across three roles. Design and build are both mine.',
+    blurb: 'Booking, points, memberships, benchmarks, workout notes, events and team tasks across three roles. Design and build are both mine.',
   },
 ]
