@@ -55,4 +55,13 @@ export const projects: Project[] = [
     cover: 'images/pulse-cover.png',
     blurb: 'Booking, points, memberships, benchmarks, workout notes, events and team tasks across three roles. Design and build are both mine.',
   },
+  {
+    slug: 'pulse-landing',
+    title: 'Pulse — animated landing page',
+    tags: 'frontend / React + TypeScript / GSAP ScrollTrigger / motion',
+    kind: 'Designed',
+    status: 'live',
+    cover: 'images/pulse-member-home.png',
+    blurb: 'A concept marketing page with an animated hero, scroll-driven screens and reduced-motion support.',
+  },
 ]

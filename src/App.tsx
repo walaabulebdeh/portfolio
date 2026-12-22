@@ -1,6 +1,9 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { projects, type Project } from './data'
 import Extranet from './Extranet'
+
+// Loaded on demand so GSAP is not part of the home page bundle.
+const Landing = lazy(() => import('./Landing'))
 
 const useRoute = () => {
   const read = () => window.location.hash.replace(/^#\/?/, '')
@@ -55,7 +58,7 @@ const Tile = ({ p }: { p: Project }) => {
       </div>
     </>
   )
-  const hasPage = ['glide-hiring-flow', 'home-hero-categories', 'pulse-gym-app', 'hotel-extranet'].includes(p.slug)
+  const hasPage = ['glide-hiring-flow', 'home-hero-categories', 'pulse-gym-app', 'hotel-extranet', 'pulse-landing'].includes(p.slug)
   return hasPage ? (
     <a className="tile" href={`#/${p.slug}`}>
       {inner}
@@ -409,7 +412,7 @@ const App = () => {
         </div>
       </header>
       <main className="wrap">
-        {route === 'glide-hiring-flow' ? <Glide /> : route === 'home-hero-categories' ? <Hero /> : route === 'pulse-gym-app' ? <Pulse /> : route === 'hotel-extranet' ? <ExtranetPage /> : <Home />}
+        {route === 'pulse-landing' ? <Suspense fallback={<p>Loading…</p>}><Landing /></Suspense> : route === 'glide-hiring-flow' ? <Glide /> : route === 'home-hero-categories' ? <Hero /> : route === 'pulse-gym-app' ? <Pulse /> : route === 'hotel-extranet' ? <ExtranetPage /> : <Home />}
         {route !== '' && <a className="back" href="#/">← All work</a>}
       </main>
       <footer>
