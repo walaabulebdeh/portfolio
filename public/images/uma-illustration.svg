@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1280" height="800" fill="#1b1b1b"/>
+
+  <!-- chat history -->
+  <rect x="48" y="48" width="150" height="50" rx="25" fill="#2a2a2a"/>
+  <text x="80" y="80" font-size="21" fill="#9ca3af">+ New chat</text>
+  <g font-size="19" font-weight="700" fill="#a3a3a3">
+    <text x="60" y="156">Today</text>
+    <text x="60" y="382">Last month</text>
+  </g>
+  <rect x="44" y="178" width="264" height="54" rx="16" fill="#2a2a2a"/>
+  <g font-size="21" font-weight="700" fill="#fff">
+    <text x="60" y="213">Writing a proposal</text>
+    <text x="60" y="270">Profile headline ideas</text>
+    <text x="60" y="327">Setting my hourly rate</text>
+    <text x="60" y="428">Preparing for a call</text>
+    <text x="60" y="485">Portfolio feedback</text>
+    <text x="60" y="744">⚙  Manage memory</text>
+  </g>
+
+  <!-- conversation -->
+  <text x="364" y="88" font-size="38" font-weight="700" fill="#fff">Writing a proposal</text>
+  <rect x="364" y="108" width="96" height="4" fill="#fff"/>
+  <g font-size="23" fill="#fff">
+    <text x="392" y="176">Here is a simple structure for your proposal:</text>
+    <text x="414" y="260"><tspan font-weight="700">1. Open with their goal</tspan> – show that you read the post.</text>
+    <text x="414" y="318"><tspan font-weight="700">2. Share one example</tspan> – pick the closest project you have.</text>
+    <text x="414" y="376"><tspan font-weight="700">3. Suggest a first step</tspan> – small, clear and easy to accept.</text>
+    <text x="414" y="434"><tspan font-weight="700">4. End with a question</tspan> – invite the client to reply.</text>
+    <text x="392" y="524">Want me to write a first draft from your profile?</text>
+  </g>
+  <path d="M392 208H1212M392 476H1212" stroke="#6b7280" stroke-width="1.5"/>
+
+  <!-- copy and feedback buttons -->
+  <g fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linejoin="round">
+    <rect x="396" y="560" width="18" height="22" rx="3"/>
+    <path d="M402 560v-6h18v22h-6"/>
+    <path d="M452 570h6v14h-6zM458 570l8-14q8 0 4 12h11l-4 16h-19"/>
+    <path d="M504 572h6v-16h-6zM510 572l8 14q8 0 4-12h11l-4-18h-19"/>
+  </g>
+
+  <rect x="364" y="630" width="880" height="66" rx="33" fill="none" stroke="#d4f93d" stroke-width="5"/>
+  <text x="396" y="671" font-size="22" fill="#9ca3af">Ask anything…</text>
+  <circle cx="1207" cy="663" r="17" fill="none" stroke="#9ca3af" stroke-width="2"/>
+  <path d="M1202 655l13 8-13 8z" fill="#9ca3af"/>
+  <text x="804" y="744" font-size="18" fill="#a3a3a3" text-anchor="middle">Illustration · made-up content</text>
+</svg>

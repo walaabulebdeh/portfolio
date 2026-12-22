@@ -38,6 +38,7 @@ export const projects: Project[] = [
     tags: 'frontend / AI chat UI / memory controls',
     kind: 'Built',
     status: 'locked',
+    cover: 'images/uma-illustration.svg',
     blurb: 'Frontend work on Upwork’s AI assistant: the live beta for talent (chat and memory controls) and an unreleased version for clients. Confidential; happy to walk through it in an interview.',
   },
   {
