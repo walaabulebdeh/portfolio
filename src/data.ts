@@ -72,6 +72,7 @@ export const projects: Project[] = [
     tags: 'design + build / e-commerce / for a friend’s brand',
     kind: 'Client',
     status: 'progress',
+    cover: 'images/be-one-cover.jpg',
     url: 'https://beoneathletics.com/',
     blurb: 'I’m designing and building a store for chalkless gymnastics grips, with product pages and a size calculator. Opens the live site.',
   },
