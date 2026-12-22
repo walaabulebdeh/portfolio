@@ -50,9 +50,24 @@ export default function Landing() {
 
       gsap.to('.lp-hero-phone', {
         yPercent: -12,
+        rotationY: -28,
+        rotationX: 10,
+        transformPerspective: 900,
         ease: 'none',
         scrollTrigger: { trigger: '.lp-hero', start: 'top top', end: 'bottom top', scrub: true },
       })
+      // 3D tilt: the story phone turns as you scroll through the three roles.
+      gsap.fromTo(
+        '.lp-stage',
+        { rotationY: 28, rotationX: 8, transformPerspective: 900 },
+        {
+          rotationY: -28,
+          rotationX: -6,
+          ease: 'none',
+          scrollTrigger: { trigger: '.lp-story', start: 'top bottom', end: 'bottom top', scrub: 0.5 },
+        },
+      )
+
       gsap.to('.lp-glow', { xPercent: 20, yPercent: 15, duration: 6, repeat: -1, yoyo: true, ease: 'sine.inOut' })
 
       gsap.utils.toArray<HTMLElement>('.lp-rule').forEach((el, i) => {
