@@ -59,6 +59,13 @@ const Tile = ({ p }: { p: Project }) => {
     </>
   )
   const hasPage = ['glide-hiring-flow', 'home-hero-categories', 'pulse-gym-app', 'hotel-extranet', 'pulse-landing'].includes(p.slug)
+  if (p.url) {
+    return (
+      <a className="tile" href={p.url} target="_blank" rel="noopener noreferrer">
+        {inner}
+      </a>
+    )
+  }
   return hasPage ? (
     <a className="tile" href={`#/${p.slug}`}>
       {inner}
@@ -104,6 +111,13 @@ const Home = () => (
       <h2 className="group">Designed &amp; built <span>my own product, design and code</span></h2>
       <div className="grid">
         {projects.filter((p) => p.kind === 'Designed').map((p) => <Tile key={p.slug} p={p} />)}
+      </div>
+    </section>
+
+    <section>
+      <h2 className="group">In progress <span>work for a friend’s business</span></h2>
+      <div className="grid">
+        {projects.filter((p) => p.kind === 'Client').map((p) => <Tile key={p.slug} p={p} />)}
       </div>
     </section>
   </>

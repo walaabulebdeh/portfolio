@@ -1,4 +1,4 @@
-export type Kind = 'Built' | 'Designed' | 'Recreated'
+export type Kind = 'Built' | 'Designed' | 'Recreated' | 'Client'
 export type Status = 'live' | 'locked' | 'progress'
 
 export interface Project {
@@ -8,6 +8,8 @@ export interface Project {
   kind: Kind
   status: Status
   cover?: string
+  /** External site: the tile opens it in a new tab. */
+  url?: string
   blurb: string
 }
 
@@ -63,5 +65,14 @@ export const projects: Project[] = [
     status: 'live',
     cover: 'images/pulse-member-home.png',
     blurb: 'A concept marketing page with an animated hero, scroll-driven screens and reduced-motion support.',
+  },
+  {
+    slug: 'be-one-athletics',
+    title: 'Be One Athletics — online store',
+    tags: 'design + build / e-commerce / for a friend’s brand',
+    kind: 'Client',
+    status: 'progress',
+    url: 'https://beoneathletics.com/',
+    blurb: 'I’m designing and building a store for chalkless gymnastics grips, with product pages and a size calculator. Opens the live site.',
   },
 ]
