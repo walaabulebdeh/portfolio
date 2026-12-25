@@ -2,7 +2,7 @@
 
 Personal portfolio built with React, TypeScript and Vite.
 
-- `src/Extranet.tsx` — interactive hotel inventory and rates calendar demo (made-up data, English/Arabic with RTL)
+- `public/images/extranet-*.png` — screenshots of the hotel availability and prices grid (English and Arabic)
 - Screenshots are from public pages; confidential work is not shown.
 
 ```bash

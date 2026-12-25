@@ -1,4 +1,4 @@
-export type Kind = 'Built' | 'Designed' | 'Recreated' | 'Client'
+export type Kind = 'Built' | 'Designed' | 'Earlier' | 'Client'
 export type Status = 'live' | 'locked' | 'progress'
 
 export interface Project {
@@ -43,11 +43,12 @@ export const projects: Project[] = [
   },
   {
     slug: 'hotel-extranet',
-    title: 'Hotel extranet: inventory & rates calendar',
-    tags: 'frontend / React / bulk editing / Arabic RTL — recreated, made-up data',
-    kind: 'Recreated',
+    title: 'Hotel extranet: availability & prices grid',
+    tags: 'frontend / React / bulk editing / Arabic RTL / rebuilt UI, sample data',
+    kind: 'Earlier',
     status: 'live',
-    blurb: 'Hotels set availability and prices per room and date. Edit cells, bulk-update dates and switch to Arabic. A live demo of a tool I built for web and React Native.',
+    cover: 'images/extranet-grid.png',
+    blurb: 'Hotels set availability and prices per room and date. Where hotels set availability and prices per room and date. I built it for web and React Native.',
   },
   {
     slug: 'pulse-gym-app',

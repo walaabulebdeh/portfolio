@@ -1,6 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { projects, type Project } from './data'
-import Extranet from './Extranet'
 
 // Loaded on demand so GSAP is not part of the home page bundle.
 const Landing = lazy(() => import('./Landing'))
@@ -101,9 +100,9 @@ const Home = () => (
     </section>
 
     <section>
-      <h2 className="group">Try it <span>interactive demo of earlier work, rebuilt with made-up data</span></h2>
+      <h2 className="group">Earlier work <span>hotel software</span></h2>
       <div className="grid">
-        {projects.filter((p) => p.kind === 'Recreated').map((p) => <Tile key={p.slug} p={p} />)}
+        {projects.filter((p) => p.kind === 'Earlier').map((p) => <Tile key={p.slug} p={p} />)}
       </div>
     </section>
 
@@ -381,31 +380,44 @@ const Pulse = () => (
 
 const ExtranetPage = () => (
   <article>
-    <p className="eyebrow">Recreated · Interactive demo</p>
-    <h1>Hotel extranet: inventory &amp; rates calendar</h1>
+    <p className="eyebrow">Built · Web and mobile</p>
+    <h1>Hotel extranet: availability &amp; prices grid</h1>
     <p className="lede">
       Hotels use an extranet to tell a travel platform how many rooms they can sell and at what
       price, for every room type and date. I built the web version and a React Native mobile version
-      of this tool. The original screens are not mine to share, so this is a recreation from memory.
+      of this tool.
     </p>
     <Facts
       items={[
-        ['Original role', 'Frontend developer: web (React) and mobile (React Native)'],
-        ['This demo', 'Rebuilt in React and TypeScript with made-up data'],
-        ['Not included', 'No company code, data, names or prices'],
-        ['Try it', 'Edit a cell, use bulk update, switch to Arabic'],
+        ['My role', 'Frontend developer: web and mobile'],
+        ['Stack', 'React · React Native'],
+        ['Languages', 'English and Arabic (RTL)'],
       ]}
     />
-    <Extranet />
+    <h2>Availability and prices grid</h2>
+    <Shot
+      src="images/extranet-grid.png"
+      alt="Hotel extranet calendar showing 14 days for three room types, with room status, rooms to sell, bookings, rates and minimum stay"
+      caption="Two weeks at a glance. Open, closed and sold-out dates stand out, and weekends are tinted."
+    />
+    <Shot
+      src="images/extranet-bulk.png"
+      alt="Bulk edit side panel next to the calendar, with seven dates highlighted for one room"
+      caption="Bulk edit. The affected dates are highlighted in the grid before anything is applied."
+    />
+    <Shot
+      src="images/extranet-grid-ar.png"
+      alt="The same calendar in Arabic, mirrored right to left"
+      caption="Arabic, with the layout mirrored right to left and dates localised."
+    />
+    <p className="note">Interface rebuilt by me; sample data.</p>
 
-    <h2>What the demo shows</h2>
+    <h2>What the screen handles</h2>
     <ul>
-      <li><strong>Edit in place.</strong> Availability, price and open/closed per room and date, in one grid.</li>
-      <li><strong>Bulk update with a preview.</strong> Pick a date range and weekdays; the button says how many dates it will change before you apply.</li>
-      <li><strong>Changes are staged.</strong> A save bar counts unsaved changes, with Discard and Save, so a slip is never live straight away.</li>
-      <li><strong>Validation.</strong> Availability cannot exceed the number of rooms and a price must be above zero. Invalid cells are highlighted, with a message, and Save is blocked.</li>
-      <li><strong>Closed days are visible at a glance,</strong> with weekends tinted.</li>
-      <li><strong>Arabic and RTL.</strong> The switch mirrors the layout using logical CSS (the sticky room column moves to the right) and localises dates.</li>
+      <li><strong>Edit in place.</strong> Rooms to sell, rate, minimum stay and open/closed per room and date.</li>
+      <li><strong>Bulk edit with a preview.</strong> Pick a room, date range and weekdays, and see which dates will change.</li>
+      <li><strong>Changes are staged.</strong> Edited cells are marked until you save or discard them.</li>
+      <li><strong>Arabic and RTL.</strong> One layout for both directions, using logical CSS.</li>
     </ul>
   </article>
 )
@@ -434,7 +446,7 @@ const App = () => {
           <p className="footcta">
             Hiring a senior frontend engineer? <a href="mailto:wala.abulebdeh@gmail.com">wala.abulebdeh@gmail.com</a>
           </p>
-          Screenshots are from publicly available Upwork pages. Views are my own and not an official
+          Upwork screenshots are from publicly available pages. Views are my own and not an official
           Upwork statement. Confidential and unreleased work is not shown.
         </div>
       </footer>
